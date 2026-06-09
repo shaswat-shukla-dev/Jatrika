@@ -1,0 +1,16 @@
+{
+  "name": "Jatrika — Bengal Heritage Guide",
+  "short_name": "Jatrika",
+  "description": "AI-powered heritage travel guide for Kolkata, Bengal",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1A1130",
+  "theme_color": "#E8871A",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "categories": ["travel", "lifestyle", "education"],
+  "lang": "en-IN",
+  "dir": "ltr"
+}
